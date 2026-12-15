@@ -21,7 +21,11 @@ export function generarReporte(estado: EstadoMatricula): string {
         case "FINALIZADA":
             return `Matrícula finalizada. Nota media: ${estado.notaMedia}`;
 
-        
+        // Patrón Análisis exhaustivo con never.
+        default: {
+            const estadoInesperado: never = estado;
+            throw new Error(`Estado de matrícula no reconocido: ${String(estadoInesperado)}`);
+        }
     } 
 
 }
