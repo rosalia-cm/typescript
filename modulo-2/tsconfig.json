@@ -1,0 +1,50 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src", // Directorio raíz de los archivos fuente
+    "outDir": "./dist", // Directorio de salida para los archivos compilados
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "NodeNext", // Sistema de resolución de módulos moderno.
+    "target": "ES2022", // Define la versión de ECMAScript a la que se compilará el código TypeScript
+    "types": [],
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true, // Activa comprobaciónes exhaustivas
+    "esModuleInterop": true, // Facilita la importación de módulos CommonJs.
+    "forceConsistentCasingInFileNames": true, // Evita errores en sistemas operativos case-sensitive (Linux).
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+  },
+
+  "include": ["src/**/*"] // El compilador debe incluir los archivos del directorio src y sus subdirectorios.
+
+
+}
